@@ -1,0 +1,40 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+peft>=0.4.0
+
+# Document processing  
+PyMuPDF>=1.23.0
+pypdf>=4.2.0
+python-docx>=0.8.11
+pdfplumber>=0.11.0
+
+# Data science and ML
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+sentence-transformers>=2.2.0
+
+# Web interface
+streamlit>=1.25.0
+plotly>=5.15.0
+
+# Language processing
+language-tool-python>=2.7.1
+textstat>=0.7.3
+
+# Utilities
+tqdm>=4.65.0
+psutil>=5.9.0
+
+# UI image audit (optional)
+Pillow>=9.5.0
+pytesseract>=0.3.10
+opencv-python>=4.8.0.76
+
+# Windows-only (optional for .doc parsing)
+pywin32>=306; sys_platform == 'win32'
+
+# Development tools (optional)
+pytest>=7.4.0
